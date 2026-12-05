@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.1.0 — 2026-12-05
+
+### New
+
+- Presets: you can keep your presets in folders (up to 3 levels). The factory presets now sit in a "Factory" sub-menu of the list, and the menu has the same actions as E-minent 310: Save as, Save, Move to, Delete, and New / Rename / Move / Delete folder. A preset name is unique in the whole tree.
+- Your existing presets and projects load as before. A project remembers the loaded preset by its name and its folder: if the preset was moved since, it is found again by its name.
+
+### Changed
+
+- The download zips now contain `CHANGELOG.txt`, `LICENSE.txt` and the user guide as `README.pdf` (instead of `CHANGELOG.md`, `LICENSE` and `README.md`), so that any text editor or PDF reader opens them.
+
+### Fixed
+
+- A damaged or hostile project or preset file can no longer crash the host: a document nested more than 16 levels deep is refused (the plug-in keeps its settings; a refused preset shows as unreadable). Normal projects and presets load exactly as before.
+
 ## 1.0.5 — 2026-11-24
 
 ### New

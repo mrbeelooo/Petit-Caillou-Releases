@@ -1,10 +1,20 @@
 # PetitCaillou
 
-**A free four-stage phaser plugin in the spirit of 1970s phase pedals: warm, simple to play, and deep when you want it to be.**
+PetitCaillou is a VST3 re-creation of the Electro-Harmonix Small Stone Phaser, primarily based on the V2 version of the pedal, which the author owns. Some features are widely inspired by the late BigRock plugin by Art Acoustics, discontinued since 2016.
 
 **[⬇ Download the latest release](https://github.com/mrbeelooo/Petit-Caillou-Releases/releases/latest)** · Windows and macOS · free
 
 PetitCaillou gives you the classic one-knob phaser sound out of the box, then lets you open up a second panel (**MORE STONES**) with a full set of tone, feedback and LFO controls. It comes with a realistic 3D interface (built with Blender) in three skins.
+
+PetitCaillou was written in a clean-room manner. It is based on:
+
+- the schematic of the pedal;
+- the sound produced by the demo version of BigRock, used as a listening reference;
+- calibration against an original Small Stone V2, by ear and with a spectrum analyzer.
+
+AI was used to analyze the spectrum and the sound in order to calibrate PetitCaillou, and the plugin was developed with AI assistance (Claude).
+
+No code, binary or asset from BigRock was used.
 
 | System | Formats |
 |---|---|
@@ -34,7 +44,7 @@ PetitCaillou gives you the classic one-knob phaser sound out of the box, then le
 - **LFO TOOLS**: tempo **SYNC**, **STOP**, six waveforms (**SHAPE**), pulse width (**PW**), **MOVE**, stereo **OFFSET** and **T.O.S** (Trigger On Sound) with a **THLD** threshold.
 - **Woosh-o-meter**: an LED bar that shows where the sweep is and how strong it is.
 - **LVL IN / LVL OUT** gain (±12 dB) with level bars and clip indicators.
-- **Five factory presets**, plus your own presets saved as simple files.
+- **Five factory presets**, plus your own presets saved as simple files, which you can sort into folders.
 - **Three skins**: Warm Red (default), Raw Alu and Cold Blue, rendered in 3D.
 - **Automatable parameters**, named exactly like the controls on the interface.
 - **Light on the CPU**: about 1 % of one core in stereo at 48 kHz.
@@ -97,6 +107,7 @@ The default mode is deliberately simple, like a classic pedal.
 | **SKIN** | Changes the look of the plugin. |
 | **MORE STONES** | Opens the advanced panel. |
 | **ABOUT** | Version, loaded plugin format, credits and notices. |
+| **Bottom-right corner** | Drag it to resize the window (60 % to 120 %, proportions kept); double-click it to go back to 100 %. The size is saved with your project. The top bar (presets, LVL IN / LVL OUT) keeps its size. |
 
 ## MORE STONES mode
 
@@ -131,7 +142,7 @@ Click **MORE STONES** to open a panel on the right of the plugin. In this mode, 
 Good to know:
 
 - STOP, SHAPE, PW, T.O.S and THLD only act in MORE STONES mode.
-- T.O.S is armed when the plugin loads, at every transport start and at every change, and fires once per playback. It is unavailable while SYNC or STOP is active.
+- T.O.S is armed when the plugin loads, at every transport start and at every change, and fires once per arming. It also works while the host transport is stopped (live playing): the LFO waits for the first sound. It is unavailable while SYNC or STOP is active.
 - The signal that T.O.S listens to is the one shown on the LVL IN bar, noise included.
 
 **Woosh-o-meter** — the read-only LED bar at the bottom of the panel shows where the sweep currently is, from low (left) to high (right), and how strong it is.
@@ -159,10 +170,12 @@ The `Standalone` folder of both zips contains `PetitCaillou.exe` (Windows) or `P
 
 ## Found a problem, have an idea?
 
-Open an issue in the [Issues](../../issues) tab, with your system, your DAW, the plugin version and what happened.
+Open an issue in the [Issues](https://github.com/mrbeelooo/Petit-Caillou-Releases/issues) tab of the Releases repository, with your system, your DAW, the plugin version and what happened.
 
 ## License
 
 The plugin is free to use, including in commercial music productions. The source code is not distributed (all rights reserved). Built with JUCE and the Steinberg VST3 SDK. VST is a registered trademark of Steinberg Media Technologies GmbH. Audio Units is a trademark of Apple Inc.
 
 By Mr.Beelooo.
+
+Small Stone and Electro-Harmonix are trademarks of their respective owners. PetitCaillou is an independent project and is not affiliated with or endorsed by them or by Art Acoustics.
