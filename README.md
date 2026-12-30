@@ -106,7 +106,7 @@ The default mode is deliberately simple, like a classic pedal.
 | **RATE indicator** | Pulses with the LFO. |
 | **SKIN** | Changes the look of the plugin. |
 | **MORE STONES** | Opens the advanced panel. |
-| **ABOUT** | Version, loaded plugin format, credits and notices. |
+| **ABOUT** | Version, loaded plugin format, credits and notices, the link to the author's YouTube channel and a "Support me on Ko-fi" button (both open in your web browser; the plug-in itself never connects to the internet). |
 | **Bottom-right corner** | Drag it to resize the window (60 % to 120 %, proportions kept); double-click it to go back to 100 %. The size is saved with your project. The top bar (presets, LVL IN / LVL OUT) keeps its size. |
 
 ## MORE STONES mode

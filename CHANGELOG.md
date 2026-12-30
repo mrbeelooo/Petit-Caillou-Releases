@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.1.1 — 2026-12-30
+
+### New
+
+- About window: a "Support me on Ko-fi" button below the YouTube link opens the author's Ko-fi page in your web browser. The plug-in does not connect to the internet itself.
+
+### Changed
+
+- The "Battery Mod High" and "Battery Mod Low" factory presets have a quieter NOISE: 18 dB lower (-76.3 dB and -80.0 dB instead of -58.3 dB and -62.0 dB). Their other settings are unchanged, and projects that already use them keep their own saved values.
+
 ## 1.1.0 — 2026-12-05
 
 ### New
