@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.1.2 — 2027-01-01
+
+### Fixed
+
+- A damaged project can no longer make the plug-in read outside its memory: a saved state whose bytes are not valid UTF-8 (for example a damaged header) is now refused before it is read, and the plug-in keeps its settings. Normal projects load exactly as before.
+
+### Documentation
+
+- Windows: the README and the Release notes now say that the Microsoft Visual C++ Redistributable (x64), version 14.44 or newer, must be installed (free, not included in the plug-in); without it the plug-in may not appear in your DAW.
+
 ## 1.1.1 — 2026-12-30
 
 ### New

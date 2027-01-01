@@ -56,9 +56,10 @@ Go to the [**Releases**](https://github.com/mrbeelooo/Petit-Caillou-Releases/rel
 
 **Windows**
 
-1. Extract the zip.
-2. Copy the `PetitCaillou.vst3` folder to your VST plugin folder - commonly `C:\Program Files\Common Files\VST3\`.
-3. Rescan plugins in your DAW.
+1. Install the **Microsoft Visual C++ Redistributable (x64), version 14.44 or newer**, if your PC does not have it yet ([download](https://aka.ms/vc14/vc_redist.x64.exe)). It is a free Microsoft component that many programs already install, and it is not included in the plugin. Without it, the plugin may not appear in your DAW.
+2. Extract the zip.
+3. Copy the `PetitCaillou.vst3` folder to your VST plugin folder - commonly `C:\Program Files\Common Files\VST3\`.
+4. Rescan plugins in your DAW.
 
 **macOS** — follow `README.txt` (included in the zip):
 
